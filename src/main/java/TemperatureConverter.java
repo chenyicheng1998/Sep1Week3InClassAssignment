@@ -23,6 +23,17 @@ public class TemperatureConverter {
     }
 
     /**
+     * Converts temperature from Kelvin to Celsius
+     * Formula: Celsius = Kelvin - 273.15
+     *
+     * @param kelvin temperature in Kelvin
+     * @return temperature in Celsius
+     */
+    public double kelvinToCelsius(double kelvin) {
+        return kelvin - 273.15;
+    }
+
+    /**
      * Checks if the given Celsius temperature is extreme
      * Extreme temperatures are below -40°C or above 50°C
      *

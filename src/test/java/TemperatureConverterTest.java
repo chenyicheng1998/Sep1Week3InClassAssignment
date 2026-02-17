@@ -69,4 +69,22 @@ class TemperatureConverterTest {
         assertFalse(converter.isExtremeTemperature(25));
         assertFalse(converter.isExtremeTemperature(-20));
     }
+
+    @Test
+    void kelvinToCelsius() {
+        // Test the example from the assignment: 300 K = 26.85°C
+        assertEquals(26.85, converter.kelvinToCelsius(300), 0.01);
+
+        // Test absolute zero (0 K = -273.15°C)
+        assertEquals(-273.15, converter.kelvinToCelsius(0), 0.01);
+
+        // Test freezing point of water (273.15 K = 0°C)
+        assertEquals(0, converter.kelvinToCelsius(273.15), 0.01);
+
+        // Test boiling point of water (373.15 K = 100°C)
+        assertEquals(100, converter.kelvinToCelsius(373.15), 0.01);
+
+        // Test room temperature (293.15 K = 20°C)
+        assertEquals(20, converter.kelvinToCelsius(293.15), 0.01);
+    }
 }
