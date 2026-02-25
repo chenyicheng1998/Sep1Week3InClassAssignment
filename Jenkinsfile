@@ -16,7 +16,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/chenyicheng1998/Sep1Week3InClassAssignment.git'
+                git branch: 'main',
+                    url: 'https://github.com/chenyicheng1998/Sep1Week3InClassAssignment.git'
             }
         }
 
